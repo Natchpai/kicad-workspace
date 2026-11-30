@@ -325,7 +325,7 @@
 		(uuid "230b1fea-af39-44e3-8e97-7d640fc2dc5a")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/library/3D/Package_DFN_QFN/Texas_VQFN-HR-12_2x2.5mm_P0.5mm_ThermalVias_TPS2121RUXR.step"
+	(model "${KIPRJMOD}/library/3D/Package_DFN_QFN/Texas_VQFN-HR-12_2x2.5mm_P0.5mm_TPS2121RUXR.step"
 		(offset
 			(xyz 0 0 0)
 		)
