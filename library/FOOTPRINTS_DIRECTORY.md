@@ -2,7 +2,7 @@
 
 Custom KiCad footprints are stored in footprints/. Each nonempty .pretty folder is one library. Names below omit the .kicad_mod suffix.
 
-Inventory: 32 libraries, 143 footprints.
+Inventory: 32 libraries, 145 footprints.
 
 - **0_Capacitor_SMD.pretty** (11) — CP_EIA-3528-21_Kemet-B, CP_EIA-6032-28_Kemet-C, CP_Elec_Panasonic_OS-CON-SVPK_6.3x6.3mm_H5.9mm, CP_Elec_Wuerth_WCAP-ASLI_5x5mm_H5.5mm, CP_Elec_Wuerth_WCAP-ASLI_6.3x6.3mm_H5.5mm, C_0201_0603Metric_Murata, C_0402_1005Metric_NomDensity, C_0603_1608Metric_NomDensity, C_0805_2012Metric_NomDensity, C_1206_3216Metric_NomDensity, C_1210_3225Metric_NomDensity
 - **0_Conn_AMASS.pretty** (3) — AMASS_XT30PW-M, AMASS_XT60PW-F_1x02_P7.20mm_Horizontal, AMASS_XT60PW-M_1x02_P7.20mm_Horizontal
@@ -13,14 +13,14 @@ Inventory: 32 libraries, 143 footprints.
 - **0_Conn_JST.pretty** (9) — JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal, JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal, JST_GH_SM05B-GHS-TB_1x05-1MP_P1.25mm_Horizontal, JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal, JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal, JST_GH_SM08B-GHS-TB_1x08-1MP_P1.25mm_Horizontal, JST_GH_SM10B-GHS-TB_1x10-1MP_P1.25mm_Horizontal, JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal, JST_ZH_B2B-ZR_1x02_P1.50mm_Vertical
 - **0_Conn_Mezzanine.pretty** (1) — Amphenol_10144518-101802LF_2x50_P0.8mm_Vertical
 - **0_Conn_Molex.pretty** (3) — Molex_CLIK-Mate_502494-0670_1x06-1MP_P2.00mm_Horizontal, Molex_Mini-Fit_Jr_5569-04A2_2x02_P4.20mm_Horizontal, Molex_Mini-Fit_Jr_5569-06A2_2x03_P4.20mm_Horizontal
-- **0_Conn_PinHeader.pretty** (6) — PinHeader_1x02_P2.54mm_Vertical, PinHeader_1x03_P2.54mm_Horizontal, PinHeader_2x04_P2.54mm_Vertical, PinHeader_2x05_P1.27mm_Vertical_SMD, PinHeader_2x08_P2.54mm_Vertical, SAMTEC_TSW-104-08-F-T-RA
+- **0_Conn_PinHeader.pretty** (7) — PinHeader_1x02_P2.54mm_Vertical, PinHeader_1x03_P2.54mm_Horizontal, PinHeader_2x04_P2.54mm_Vertical, PinHeader_2x05_P1.27mm_Vertical_SMD, PinHeader_2x08_P2.54mm_Vertical, SAMTEC_TSW-101-22-G-T-RA, SAMTEC_TSW-104-08-F-T-RA
 - **0_Conn_RF.pretty** (1) — SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount
 - **0_Conn_USB.pretty** (5) — USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal, USB_C_Receptacle_GCT_USB4215-03-A_16P_TopMnt_Horizontal, USB_Micro-B_GCT_USB3076-30-A, USB_Mini-B_Lumberg_2486_01_Horizontal, USB_Mini-B_TE_2172034-1
 - **0_Crystal.pretty** (1) — Crystal_SMD_Abracon_ABM11W-4Pin_2.0x1.6mm
 - **0_Diode_SMD.pretty** (8) — D_SMA, D_SMB_J-Bend, D_SOD-123, D_SOD-123FL, D_SOD-323, D_SOD-523, D_SOD-882, D_SOD-923
 - **0_Graphics.pretty** (4) — HotSurface, LayerMarker_4_6.35x2.54mm_TextH1mm_P1.27mm_LowerMirrored, NP_Logo_5mm, NP_Logo_8mm
 - **0_Inductor_SMD.pretty** (11) — L_0603_1608Metric, L_Abracon_AMDLA3020S, L_Abracon_AMDLA4020S, L_Abracon_AMELA2012S, L_Abracon_AMPLH5030S, L_Abracon_AOTA-B201208S, L_Abracon_AOTA-B252010S, L_Abracon_ASPI-8040HS, L_Chilisin_BDCD00201610, L_JIERR_PCR0420, L_Wuerth_WE-XHMI-744393665100
-- **0_LED_SMD.pretty** (1) — LED_0603_1608Metric
+- **0_LED_SMD.pretty** (2) — LED_0603_1608Metric, LED_SMD_2835_Kingbright_AAA3528LSEEZGKQBKS
 - **0_MountingHole.pretty** (1) — MountingHole_3.2mm_M3_Pad_Via
 - **0_NetTie.pretty** (5) — NetTie-2_SMD_Pad0.15mm, NetTie-2_SMD_Pad0.2mm, NetTie-2_SMD_Pad0.3mm, NetTie-2_SMD_Pad0.4mm, NetTie-2_SMD_Pad0.5mm
 - **0_Oscillator.pretty** (3) — Oscillator_SMD_Abracon_ASDDV-4Pin_2.5x2.0mm, Oscillator_SMD_Abracon_ASDMB-4Pin_2.5x2.0mm, Oscillator_SMD_ECS_2520MV-4Pin_2.5x2.0mm
