@@ -2,10 +2,11 @@
 
 Custom KiCad 10 symbols are stored in symbols/ as unpacked .kicad_symdir libraries. Each file contains one symbol.
 
-Inventory: 43 libraries, 131 symbols.
+Inventory: 44 libraries, 135 symbols.
 
 - **0_Amplifier_Operational.kicad_symdir** (1) — TLV9061xDBV
 - **0_Capacitor.kicad_symdir** (2) — C, C_Polarized
+- **0_Conn.kicad_symdir** (1) — SAMTEC_TSW-101-22-G-T-RA
 - **0_Conn_Card.kicad_symdir** (1) — Micro_SD_Card_Det1
 - **0_Conn_Ethernet.kicad_symdir** (2) — JXD0-0019NL, MGB005-1CF1B002H
 - **0_Conn_Generic.kicad_symdir** (19) — Conn_01x02, Conn_01x02_MountingPin, Conn_01x03, Conn_01x03_MountingPin, Conn_01x04_MountingPin, Conn_01x05_MountingPin, Conn_01x06, Conn_01x06_MountingPin, Conn_01x08_MountingPin, Conn_01x10_MountingPin, Conn_01x16_MountingPin, Conn_02x02_Top_Bottom, Conn_02x03_Top_Bottom, Conn_ARM_JTAG_SWD_10, Conn_JTAG_STDC10, SAMTEC_TSW-104-08-F-T-RA, SolderPad, TestPoint, XT30PW-M
@@ -19,7 +20,7 @@ Inventory: 43 libraries, 131 symbols.
 - **0_Interface_Ethernet.kicad_symdir** (1) — KSZ9131RNX
 - **0_Interface_USB.kicad_symdir** (2) — FT2232HQ, USB3320C-EZK
 - **0_Jumper.kicad_symdir** (11) — Jumper_2_Bridged, Jumper_2_Open, Jumper_2_Small_Bridged, Jumper_2_Small_Open, Jumper_3_Bridged12, Jumper_3_Open, SolderJumper_2_Bridged, SolderJumper_2_Open, SolderJumper_3_Bridged12, SolderJumper_3_Bridged123, SolderJumper_3_Open
-- **0_LED.kicad_symdir** (1) — LED
+- **0_LED.kicad_symdir** (3) — Kingbright_LED_RAGB_AAA3528LSEEZGKQBKS, LED, LED_RAGB
 - **0_Logic_74x.kicad_symdir** (2) — SN74LVC1G07DCK, SN74LVC1G34DCK
 - **0_MCU_ST_STM32F1.kicad_symdir** (2) — STM32F100C8Tx, STM32F103C8Tx
 - **0_MCU_ST_STM32G4.kicad_symdir** (1) — STM32G474R_B-C-E_Tx
@@ -33,7 +34,7 @@ Inventory: 43 libraries, 131 symbols.
 - **0_Power_Management.kicad_symdir** (2) — LM66100DCK, TPS2121RUX
 - **0_Power_Switch.kicad_symdir** (1) — TPS2051CDBV
 - **0_Protection_eFuse.kicad_symdir** (6) — STEF05PU, TPS16412DRC, TPS25923xDRC, TPS25924xDRC, TPS25925xDRC, TPS25926xDRC
-- **0_Protection_ESD.kicad_symdir** (18) — DF2S6.2CT, D_ESD_BI_DUAL, D_ESD_BI_QUAD, D_ESD_DUAL, D_ESD_QUAD, D_TVS-ESD_bi, D_TVS-ESD_uni, ESD5Z3V3, ESD9L5.0S, GSEWT3U003C, PESD2USB3UV-T, PESD4USB3BBTBR-Q, PESD4USB5BTBR-Q, PESD5V0U2BT, PUSB3FR4Z, SMBJ30A, SP3031-01E, USBLC6-2SC6
+- **0_Protection_ESD.kicad_symdir** (19) — DF2S6.2CT, D_ESD_BI_DUAL, D_ESD_BI_QUAD, D_ESD_DUAL, D_ESD_QUAD, D_TVS-ESD_bi, D_TVS-ESD_uni, ESD5Z3V3, ESD9L5.0S, GSEWT3U003C, JEN1006-3.3V-ULC, PESD2USB3UV-T, PESD4USB3BBTBR-Q, PESD4USB5BTBR-Q, PESD5V0U2BT, PUSB3FR4Z, SMBJ30A, SP3031-01E, USBLC6-2SC6
 - **0_Reference_Voltage.kicad_symdir** (1) — MCP1501-30xCHY
 - **0_Regulator_DDR_VTT.kicad_symdir** (1) — TPS51200DRC
 - **0_Regulator_Linear.kicad_symdir** (3) — LDLN025M33, SPX3819M5-L-3-3, TPS73533DRB
