@@ -1,0 +1,292 @@
+{
+  "jobs": [
+    {
+      "description": "",
+      "id": "449974e4-e9c5-4af7-a80c-f8dc719dd556",
+      "settings": {
+        "description": "",
+        "fail_on_error": true,
+        "format": "report",
+        "output_filename": "",
+        "severity": 48,
+        "units": "mm"
+      },
+      "type": "sch_erc"
+    },
+    {
+      "description": "",
+      "id": "6c1d3852-b196-4d1e-b483-0e7300d82f42",
+      "settings": {
+        "description": "",
+        "fail_on_error": true,
+        "format": "report",
+        "output_filename": "",
+        "parity": true,
+        "refill_zones": true,
+        "report_all_track_errors": true,
+        "save_board": false,
+        "severity": 48,
+        "units": "mm"
+      },
+      "type": "pcb_drc"
+    },
+    {
+      "description": "",
+      "id": "7cc952bb-2ff7-449f-ad1f-58dbf97875db",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "my_Theme",
+        "description": "",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "min_pen_width": 847,
+        "output_filename": "${PROJECTNAME}_Schematic_Rev${REVISION}_${CURRENT_DATE}.pdf",
+        "page_size": "auto",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "show_hop_over": false,
+        "use_background_color": false,
+        "variant_name": "",
+        "variant_names": []
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "",
+      "id": "d6f869a5-0615-4eb9-8e05-360859ff1926",
+      "settings": {
+        "bom_format_preset_name": "CSV",
+        "bom_preset_name": "",
+        "description": "",
+        "exclude_dnp": false,
+        "field_delimiter": ",",
+        "fields_group_by": [
+          "Reference",
+          "MFR.P/N"
+        ],
+        "fields_labels": [
+          "#",
+          "Reference",
+          "Value",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "Qty",
+          "MFR",
+          "MFR.P/N"
+        ],
+        "fields_ordered": [
+          "${ITEM_NUMBER}",
+          "Reference",
+          "Value",
+          "__Footprint",
+          "__Datasheet",
+          "__Description",
+          "${QUANTITY}",
+          "MFR",
+          "MFR.P/N"
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "BOM_${PROJECTNAME}_Rev${REVISION}_${CURRENT_DATE}.csv",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "sort_asc": true,
+        "sort_field": "${ITEM_NUMBER}",
+        "string_delimiter": "\"",
+        "variant_names": []
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Board2PDF-AssemblyDoc",
+      "id": "ae51778d-7dbc-4a67-83fc-b2f0dc1421a3",
+      "settings": {
+        "command": "\"C:\\Program Files\\KiCad\\10.0\\bin\\python.exe\" \"${KICAD10_3RD_PARTY}plugins\\com_gitlab_dennevi_Board2Pdf\\board2pdf-cli.py\" ${PROJECTNAME}.kicad_pcb",
+        "description": "",
+        "ignore_exit_code": false,
+        "output_filename": "",
+        "record_output": false
+      },
+      "type": "special_execute"
+    },
+    {
+      "description": "iBOM",
+      "id": "a27c89f6-c9b3-4fc9-b848-fbb13996e54f",
+      "settings": {
+        "command": "\"C:\\Program Files\\KiCad\\10.0\\bin\\python.exe\" \"${KICAD10_3RD_PARTY}\\plugins\\org_openscopeproject_InteractiveHtmlBom\\generate_interactive_bom.py\" --no-browser --use-ini --dest-dir \"${KIPRJMOD}\\documents\\manufacturing\\Assembly\\BOM\" \"${PROJECTNAME}.kicad_pcb\"",
+        "description": "",
+        "ignore_exit_code": false,
+        "output_filename": "",
+        "record_output": false
+      },
+      "type": "special_execute"
+    },
+    {
+      "description": "",
+      "id": "cd705ad2-6e18-49db-97bf-e86e088f62ab",
+      "settings": {
+        "black_and_white": true,
+        "check_zones": true,
+        "create_gerber_job_file": false,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "disable_aperture_macros": false,
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "include_netlist_attributes": true,
+        "layers": [
+          "B.Cu",
+          "B.Mask",
+          "B.Paste",
+          "B.SilkS",
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "In4.Cu",
+          "In3.Cu",
+          "In2.Cu",
+          "In1.Cu",
+          "F.Cu",
+          "F.Mask",
+          "F.Paste",
+          "F.SilkS",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "precision": 6,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "use_protel_file_extension": true,
+        "use_x2_format": true,
+        "variant": ""
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "",
+      "id": "fec374e4-b3b7-439c-adc5-a4e2343a9d16",
+      "settings": {
+        "description": "",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": false,
+        "excellon.minimal_header": false,
+        "excellon.mirror_y": false,
+        "excellon.oval_drill_route": false,
+        "format": "excellon",
+        "generate_map": false,
+        "generate_report": false,
+        "generate_tenting": false,
+        "gerber_precision": 5,
+        "map_format": "gerberx2",
+        "output_dir": "",
+        "report_filename": "",
+        "units": "mm",
+        "zero_format": "decimal"
+      },
+      "type": "pcb_export_drill"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "Schematic",
+      "id": "de110b90-b0ff-4dcf-ae06-9da960c433f3",
+      "only": [
+        "7cc952bb-2ff7-449f-ad1f-58dbf97875db"
+      ],
+      "settings": {
+        "output_path": "documents/schematic/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Assembly Doc",
+      "id": "7eef3dcb-9e55-4f7b-8228-ee30e2cdae3c",
+      "only": [
+        "ae51778d-7dbc-4a67-83fc-b2f0dc1421a3",
+        "a27c89f6-c9b3-4fc9-b848-fbb13996e54f"
+      ],
+      "settings": {
+        "output_path": "documents/manufacturing/Assembly/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Gerber JLCPCB",
+      "id": "66591a48-017e-4151-8ffd-0aeac3f7caee",
+      "only": [
+        "cd705ad2-6e18-49db-97bf-e86e088f62ab",
+        "fec374e4-b3b7-439c-adc5-a4e2343a9d16"
+      ],
+      "settings": {
+        "output_path": "documents/manufacturing/Fabrication/Gerber/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Verification",
+      "id": "8b67437f-24dd-4974-8cb7-1ee6d4a5af89",
+      "only": [
+        "449974e4-e9c5-4af7-a80c-f8dc719dd556",
+        "6c1d3852-b196-4d1e-b483-0e7300d82f42"
+      ],
+      "settings": {
+        "output_path": "documents/verification/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "BOM",
+      "id": "eea3c8ef-2db7-4ac5-b549-f309773c4a92",
+      "only": [
+        "449974e4-e9c5-4af7-a80c-f8dc719dd556",
+        "d6f869a5-0615-4eb9-8e05-360859ff1926"
+      ],
+      "settings": {
+        "output_path": "documents/manufacturing/Assembly/BOM/"
+      },
+      "type": "folder"
+    }
+  ]
+}
