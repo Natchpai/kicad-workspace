@@ -2,4 +2,4 @@
 
 This directory contains fabrication outputs for PCB manufacturing.
 
-- `Gerbers/` — Gerber and related fabrication files.
+- `Gerber/` — Gerber and related fabrication files.
