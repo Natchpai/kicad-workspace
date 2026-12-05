@@ -150,9 +150,57 @@
 	(property "SCH_REVIEW_DATE" "SCH_REVIEW_DATE")
 	(property "SCH_REVIEW_NAME" "SCH_REVIEW_NAME")
 	(property "STATUS" "DRAFT")
+	(gr_poly
+		(pts
+			(xy -1.5 105) (xy -3.5 106) (xy -3.5 104)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "1f22cd04-ad42-45a1-83c0-4b7fb2ca4fe9")
+	)
+	(gr_poly
+		(pts
+			(xy 148.5 -1.631406) (xy 147.5 -3.631406) (xy 149.5 -3.631406)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "beb15d02-73e6-4115-a65a-7e3dd1e23384")
+	)
+	(gr_poly
+		(pts
+			(xy 148.5 211.827082) (xy 149.5 213.827082) (xy 147.5 213.827082)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "0d7f9516-a3fa-4846-a6d8-cefea049f070")
+	)
+	(gr_poly
+		(pts
+			(xy 299 105) (xy 301 104) (xy 301 106)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "c3163561-9a23-4a37-aa0f-0cf778c63a26")
+	)
 	(gr_line
-		(start 12 105)
-		(end 285 105)
+		(start 0 105)
+		(end 297 105)
 		(stroke
 			(width 0.05)
 			(type dot)
@@ -161,14 +209,25 @@
 		(uuid "504d47fe-f233-4284-a5c3-84a023a22ee2")
 	)
 	(gr_line
-		(start 148.5 12)
-		(end 148.5 198)
+		(start 148.5 0)
+		(end 148.5 210)
 		(stroke
 			(width 0.05)
 			(type dot)
 		)
 		(layer "Dwgs.User")
 		(uuid "0fa82efc-7110-49a8-90c5-f36f050852cd")
+	)
+	(gr_rect
+		(start 98.5 55)
+		(end 198.5 155)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "bf80c07c-cf55-4ea0-9270-e2753c2e1db6")
 	)
 	(gr_text "Top Testpoint (Scale 1:1)"
 		(at 148.5 22 0)

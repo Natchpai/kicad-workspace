@@ -16,6 +16,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 0 0 1)
 		)
 		(fill
 			(type none)
@@ -28,6 +29,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 0 0 0 1)
 		)
 		(fill
 			(type none)
@@ -41,6 +43,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#2")
@@ -54,6 +57,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#C")
@@ -67,6 +71,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -79,6 +84,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#1")
@@ -92,6 +98,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -104,6 +111,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -117,6 +125,7 @@
 				(face "Century Gothic")
 				(size 3.048 3.048)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify left)
 		)
@@ -129,6 +138,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -141,6 +151,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#B")
@@ -154,6 +165,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#7")
@@ -167,6 +179,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -179,6 +192,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -191,6 +205,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -203,6 +218,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -216,6 +232,7 @@
 				(face "Century Gothic")
 				(size 8.89 8.89)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -229,6 +246,7 @@
 				(face "Century Gothic")
 				(size 6.35 6.35)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify left)
 		)
@@ -241,6 +259,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -254,6 +273,7 @@
 				(face "Century Gothic")
 				(size 6.35 6.35)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -267,6 +287,7 @@
 				(face "Century Gothic")
 				(size 3.048 3.048)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify left)
 		)
@@ -279,6 +300,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -291,6 +313,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#6")
@@ -304,6 +327,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#9")
@@ -317,6 +341,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#A")
@@ -330,6 +355,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#3")
@@ -343,6 +369,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -356,6 +383,7 @@
 				(face "Century Gothic")
 				(size 3.048 3.048)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 		)
 		(uuid "ab8a5adb-0400-4e57-add7-a0d5fb4cce22")
@@ -367,6 +395,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#3")
@@ -380,6 +409,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#4")
@@ -393,6 +423,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -406,6 +437,7 @@
 				(face "Century Gothic")
 				(size 1.524 1.524)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify left top)
 		)
@@ -418,6 +450,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#E")
@@ -431,6 +464,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -459,6 +493,7 @@
 				(face "Century Gothic")
 				(size 3.048 3.048)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 		)
 		(uuid "d6c15eeb-8ce3-440c-88de-04b9d9433e7b")
@@ -471,6 +506,7 @@
 				(face "Century Gothic")
 				(size 8.89 8.89)
 				(bold yes)
+				(color 0 0 0 1)
 			)
 			(justify left)
 		)
@@ -483,6 +519,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#8")
@@ -496,6 +533,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify right)
 		)
@@ -508,6 +546,7 @@
 			(font
 				(face "Century Gothic")
 				(size 2.54 2.54)
+				(color 0 0 0 1)
 			)
 			(justify left)
 			(href "#D")
@@ -621,6 +660,7 @@
 		(stroke
 			(width 0.508)
 			(type solid)
+			(color 0 0 0 1)
 		)
 		(uuid "4e16dec5-3586-4cfd-bbbd-b110a78a150e")
 	)
@@ -631,6 +671,7 @@
 		(stroke
 			(width 0.508)
 			(type solid)
+			(color 0 0 0 1)
 		)
 		(uuid "98ccccfa-e3d9-4f55-83d8-12c6776f3d8c")
 	)
