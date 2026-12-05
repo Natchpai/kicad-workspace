@@ -2,7 +2,7 @@
 
 Custom KiCad footprints are stored in footprints/. Each nonempty .pretty folder is one library. Names below omit the .kicad_mod suffix.
 
-Inventory: 32 libraries, 145 footprints.
+Inventory: 32 libraries, 147 footprints.
 
 - **0_Capacitor_SMD.pretty** (11) — CP_EIA-3528-21_Kemet-B, CP_EIA-6032-28_Kemet-C, CP_Elec_Panasonic_OS-CON-SVPK_6.3x6.3mm_H5.9mm, CP_Elec_Wuerth_WCAP-ASLI_5x5mm_H5.5mm, CP_Elec_Wuerth_WCAP-ASLI_6.3x6.3mm_H5.5mm, C_0201_0603Metric_Murata, C_0402_1005Metric_NomDensity, C_0603_1608Metric_NomDensity, C_0805_2012Metric_NomDensity, C_1206_3216Metric_NomDensity, C_1210_3225Metric_NomDensity
 - **0_Conn_AMASS.pretty** (3) — AMASS_XT30PW-M, AMASS_XT60PW-F_1x02_P7.20mm_Horizontal, AMASS_XT60PW-M_1x02_P7.20mm_Horizontal
@@ -18,7 +18,7 @@ Inventory: 32 libraries, 145 footprints.
 - **0_Conn_USB.pretty** (5) — USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal, USB_C_Receptacle_GCT_USB4215-03-A_16P_TopMnt_Horizontal, USB_Micro-B_GCT_USB3076-30-A, USB_Mini-B_Lumberg_2486_01_Horizontal, USB_Mini-B_TE_2172034-1
 - **0_Crystal.pretty** (1) — Crystal_SMD_Abracon_ABM11W-4Pin_2.0x1.6mm
 - **0_Diode_SMD.pretty** (8) — D_SMA, D_SMB_J-Bend, D_SOD-123, D_SOD-123FL, D_SOD-323, D_SOD-523, D_SOD-882, D_SOD-923
-- **0_Graphics.pretty** (4) — HotSurface, LayerMarker_4_6.35x2.54mm_TextH1mm_P1.27mm_LowerMirrored, NP_Logo_5mm, NP_Logo_8mm
+- **0_Graphics.pretty** (5) — HotSurface, LayerMarker_4_6.35x2.54mm_TextH1mm_P1.27mm_LowerMirrored, NP_Logo_5mm, NP_Logo_8mm, NP_Logo_Copper_4mm
 - **0_Inductor_SMD.pretty** (11) — L_0603_1608Metric, L_Abracon_AMDLA3020S, L_Abracon_AMDLA4020S, L_Abracon_AMELA2012S, L_Abracon_AMPLH5030S, L_Abracon_AOTA-B201208S, L_Abracon_AOTA-B252010S, L_Abracon_ASPI-8040HS, L_Chilisin_BDCD00201610, L_JIERR_PCR0420, L_Wuerth_WE-XHMI-744393665100
 - **0_LED_SMD.pretty** (2) — LED_0603_1608Metric, LED_SMD_2835_Kingbright_AAA3528LSEEZGKQBKS
 - **0_MountingHole.pretty** (1) — MountingHole_3.2mm_M3_Pad_Via
@@ -35,4 +35,4 @@ Inventory: 32 libraries, 145 footprints.
 - **0_Resistor_SMD.pretty** (9) — R_0201_0603Metric_Yageo, R_0402_1005Metric_NomDensity, R_0603_1608Metric_NomDensity, R_1206_3216Metric_Yageo, R_Shunt_Stackpole_CSNL2010_5025Metric_R002, R_Shunt_Yageo_PA1206_3216Metric_R004-R020, R_Shunt_Yageo_PA2010_5025Metric_R001-R003, R_Shunt_Yageo_PA2010_5025Metric_R004-R020, R_Shunt_Yageo_PA2512_6332Metric_R005-R006
 - **0_SolderJumper.pretty** (1) — SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm
 - **0_Switch.pretty** (6) — SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm, SW_Push_SPST_NO_Alps_SKRK, SW_Push_SPST_NO_CK_PTS815_4.2x3.2mm_H2.5mm, SW_Push_SPST_NO_SameSky_TS06-667-34_6x6.7mm_H3.4mm, SW_Push_SPST_NO_SameSky_TS09-63-25_6.1x3.7mm_H2.5mm, SW_SPDT_PCM12
-- **0_TestPoint.pretty** (10) — TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded, TestPoint_NoSilk_D0.5mm_Bottom, TestPoint_NoSilk_D0.5mm_Top, TestPoint_NoSilk_D1.0mm_Bottom, TestPoint_NoSilk_D1.0mm_Top, TestPoint_Pad_D1.0mm_Bottom, TestPoint_Pad_D1.0mm_Top, TestPoint_Pad_D2.0mm, TestPoint_THTPad_1.0x1.0mm_Drill0.5mm, TestPoint_THTPad_1.5x1.5mm_Drill0.7mm
+- **0_TestPoint.pretty** (11) — TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded, TestPoint_NoSilk_D0.5mm_Bottom, TestPoint_NoSilk_D0.5mm_Top, TestPoint_NoSilk_D1.0mm_Bottom, TestPoint_NoSilk_D1.0mm_Top, TestPoint_Pad_D1.0mm_Bottom, TestPoint_Pad_D1.0mm_Top, TestPoint_Pad_D1.5mm, TestPoint_Pad_D2.0mm, TestPoint_THTPad_1.0x1.0mm_Drill0.5mm, TestPoint_THTPad_1.5x1.5mm_Drill0.7mm
